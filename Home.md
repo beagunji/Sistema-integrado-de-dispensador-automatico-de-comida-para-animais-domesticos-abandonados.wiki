@@ -2,4 +2,4 @@
 
 
 ### LINK VIDEO YOUTUBE
-https://youtu.be/azJO2xMidsM](https://youtu.be/azJO2xMidsM)
+https://youtu.be/azJO2xMidsM
